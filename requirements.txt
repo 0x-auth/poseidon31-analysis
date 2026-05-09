@@ -1,0 +1,6 @@
+# Python dependencies (pure Python, no SageMath)
+# For D_reg measurements: install SageMath separately
+# https://www.sagemath.org/download.html
+
+sympy>=1.12
+numpy>=1.24
