@@ -1,0 +1,43 @@
+RF,RP,t,D_reg,Bezout_bound,macaulay_bound,variable_count,nonlinear_fraction,ratio_dreg_bezout,method,wall_time_s,peak_mem_mb,note
+2,1,2,27,27,,1,,1.0,finite_differences_exact,0.0001,N/A,"t=2 exact via finite differences, GF(32749)"
+2,2,2,81,81,,1,,1.0,finite_differences_exact,0.0004,N/A,"t=2 exact via finite differences, GF(32749)"
+2,3,2,243,243,,1,,1.0,finite_differences_exact,0.0024,N/A,"t=2 exact via finite differences, GF(32749)"
+4,1,2,243,243,,1,,1.0,finite_differences_exact,0.0024,N/A,"t=2 exact via finite differences, GF(32749)"
+4,2,2,729,729,,1,,1.0,finite_differences_exact,0.0182,N/A,"t=2 exact via finite differences, GF(32749)"
+6,1,2,2187,2187,,1,,1.0,finite_differences_exact,0.1491,N/A,"t=2 exact via finite differences, GF(32749)"
+2,1,16,pending_cluster_F4,27,67,48,0.0625,,structural_bound,N/A,N/A,cluster:weeks
+2,2,16,pending_cluster_F4,81,69,49,0.0625,,structural_bound,N/A,N/A,cluster:weeks
+2,3,16,pending_cluster_F4,243,71,50,0.0625,,structural_bound,N/A,N/A,cluster:weeks
+2,4,16,pending_cluster_F4,729,73,51,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+2,5,16,pending_cluster_F4,2187,75,52,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+2,6,16,pending_cluster_F4,6561,77,53,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+2,7,16,pending_cluster_F4,19683,79,54,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+2,8,16,pending_cluster_F4,59049,81,55,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+2,9,16,pending_cluster_F4,177147,83,56,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+2,10,16,pending_cluster_F4,531441,85,57,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+2,11,16,pending_cluster_F4,1594323,87,58,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+2,12,16,pending_cluster_F4,4782969,89,59,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+4,1,16,pending_cluster_F4,243,131,80,0.0625,,structural_bound,N/A,N/A,cluster:hours
+4,2,16,pending_cluster_F4,729,133,81,0.0625,,structural_bound,N/A,N/A,cluster:hours
+4,3,16,pending_cluster_F4,2187,135,82,0.0625,,structural_bound,N/A,N/A,cluster:hours
+4,4,16,pending_cluster_F4,6561,137,83,0.0625,,structural_bound,N/A,N/A,cluster:hours
+4,5,16,pending_cluster_F4,19683,139,84,0.0625,,structural_bound,N/A,N/A,cluster:hours
+4,6,16,pending_cluster_F4,59049,141,85,0.0625,,structural_bound,N/A,N/A,cluster:hours
+4,7,16,pending_cluster_F4,177147,143,86,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+4,8,16,pending_cluster_F4,531441,145,87,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+4,9,16,pending_cluster_F4,1594323,147,88,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+4,10,16,pending_cluster_F4,4782969,149,89,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+4,11,16,pending_cluster_F4,14348907,151,90,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+4,12,16,pending_cluster_F4,43046721,153,91,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,1,16,pending_cluster_F4,2187,195,112,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,2,16,pending_cluster_F4,6561,197,113,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,3,16,pending_cluster_F4,19683,199,114,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,4,16,pending_cluster_F4,59049,201,115,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,5,16,pending_cluster_F4,177147,203,116,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,6,16,pending_cluster_F4,531441,205,117,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,7,16,pending_cluster_F4,1594323,207,118,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,8,16,pending_cluster_F4,4782969,209,119,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,9,16,pending_cluster_F4,14348907,211,120,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,10,16,pending_cluster_F4,43046721,213,121,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,11,16,pending_cluster_F4,129140163,215,122,0.0625,,structural_bound,N/A,N/A,extrapolate_only
+6,12,16,pending_cluster_F4,387420489,217,123,0.0625,,structural_bound,N/A,N/A,extrapolate_only

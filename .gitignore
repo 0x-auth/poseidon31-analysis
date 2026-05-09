@@ -6,4 +6,4 @@ __pycache__/
 dist/
 build/
 .env
-data/dreg_table.csv
+# data/dreg_table.csv — tracked intentionally (empirical measurements)
